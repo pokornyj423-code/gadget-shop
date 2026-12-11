@@ -1,0 +1,119 @@
+[
+ {
+  "slug": "mini-drift-auto-1-43-gyro",
+  "name": "Mini drift auto 1:43 s gyroskopem",
+  "group": "teen",
+  "price": 949,
+  "tag": "Drift, který se vejde na stůl",
+  "desc": "Malé RC auto na dálkové ovládání určené na hladké podlahy a stoly. Gyroskop pomáhá držet smyk a LED světla dělají jízdu ve tmě efektnější.",
+  "bullets": [
+   "Měřítko 1:43, pohon všech kol (4WD)",
+   "Rádiové ovládání 2,4 GHz",
+   "Gyroskop pro stabilizaci smyku",
+   "LED osvětlení (podle provedení)"
+  ],
+  "delivery": "10–20 dní",
+  "dnote": "Posíláme přímo od dodavatele mimo EU. Standardní doprava do Evropy trvá obvykle 10–20 dní.",
+  "age": "Určeno spíše pro starší děti a dospělé; sbírejte drobné díly mimo dosah malých dětí."
+ },
+ {
+  "slug": "turbo-racing-1-76-drift",
+  "name": "Mini drift auto 1:76 velikosti prstu",
+  "group": "teen",
+  "price": 2299,
+  "tag": "Nejmenší proporcionální RC auto",
+  "desc": "Mikro RC auto délky kolem 5 cm s proporcionálním řízením i plynem, gyroskopem a nabíjením přes USB-C. Hodí se na stůl, na dráhu z podložky nebo jako sběratelský dárek.",
+  "bullets": [
+   "Měřítko 1:76, délka asi 50 mm, hmotnost asi 13 g",
+   "Plně proporcionální řízení a plyn, gyroskop",
+   "Vestavěný Li-Po akumulátor 75 mAh, nabíjení USB-C",
+   "Ovladač 2,4 GHz na 4 tužkové baterie AAA (nejsou součástí)",
+   "Dosah asi 30 m"
+  ],
+  "delivery": "10–20 dní",
+  "dnote": "Posíláme přímo od dodavatele mimo EU. Standardní doprava do Evropy trvá obvykle 10–20 dní.",
+  "age": "Obsahuje drobné díly a vestavěný akumulátor. Ne pro malé děti."
+ },
+ {
+  "slug": "wltoys-k989-1-28-rc-drift",
+  "name": "RC auto 1:28 4WD (typ WLtoys K989)",
+  "group": "teen",
+  "price": 1799,
+  "tag": "Klasika mezi mini RC auty",
+  "desc": "Oblíbený model v měřítku 1:28 s pohonem všech kol a kovovými prvky podvozku. Používá se na drift i závody na hladkém povrchu.",
+  "bullets": [
+   "Měřítko 1:28, pohon 4WD, rádio 2,4 GHz",
+   "Kovové prvky podvozku (podle popisu prodejců)",
+   "Rychlost až asi 30 km/h (údaj prodejce)",
+   "Na českém i zahraničním trhu jsou k dispozici náhradní díly"
+  ],
+  "delivery": "10–20 dní",
+  "dnote": "Posíláme přímo od dodavatele mimo EU. Standardní doprava do Evropy trvá obvykle 10–20 dní.",
+  "age": "Není určeno malým dětem."
+ },
+ {
+  "slug": "hrejivy-kracni-maser",
+  "name": "Masážní přístroj na krk a ramena s teplem",
+  "group": "doma",
+  "price": 899,
+  "tag": "Pohodlí po dlouhém dni",
+  "desc": "Kompaktní masážní přístroj na krk a ramena s funkcí tepla. Praktický dárek pro rodiče, babičky a dědečky i pro každého, kdo sedí u počítače.",
+  "bullets": [
+   "Mini provedení pro krk a ramena",
+   "Funkce zahřívání (podle popisu dodavatele)",
+   "Skladem v EU (Itálie)"
+  ],
+  "delivery": "4–7 dní",
+  "dnote": "Odesíláme z evropského skladu (Itálie). Dodavatel udává dodání 4–7 dní.",
+  "age": "Nejde o zdravotnický prostředek. Při zdravotních potížích se poraďte s lékařem."
+ },
+ {
+  "slug": "usb-vyhrivana-sala",
+  "name": "USB vyhřívaná šála / přehoz",
+  "group": "doma",
+  "price": 1590,
+  "tag": "Teplo na gauči i u stolu",
+  "desc": "Nositelná vyhřívaná šála napájená přes USB. Podle popisu dodavatele je omyvatelná a hodí se do interiéru.",
+  "bullets": [
+   "Napájení USB (power banka není součástí)",
+   "Nositelný přehoz, více barev (béžová, černá, modrá, zelená)",
+   "Praní podle popisu dodavatele – návod doplníme po ověření vzorku",
+   "Skladem v EU (Itálie)"
+  ],
+  "delivery": "4–7 dní",
+  "dnote": "Odesíláme z evropského skladu (Itálie). Dodavatel udává dodání 4–7 dní.",
+  "age": "Používejte podle návodu a ne bez dozoru u dětí a osob, které nevnímají teplo."
+ },
+ {
+  "slug": "masazni-bryle-na-oci",
+  "name": "Masážní brýle na oči",
+  "group": "doma",
+  "price": 1790,
+  "tag": "Chvilka klidu po práci s displejem",
+  "desc": "Masážní brýle pro relaxaci očí a okolí. Hodí se jako dárek pro ty, kdo tráví hodně času u obrazovky.",
+  "bullets": [
+   "Provedení brýle na hlavu",
+   "Barvy bílá (skladem) a červená (aktuálně nedostupná)",
+   "Skladem v EU (Itálie)"
+  ],
+  "delivery": "4–7 dní",
+  "dnote": "Odesíláme z evropského skladu (Itálie). Dodavatel udává dodání 4–7 dní.",
+  "age": "Nejde o zdravotnický prostředek. Při problémech se zrakem se obraťte na lékaře."
+ },
+ {
+  "slug": "prenosny-mini-mixer",
+  "name": "Přenosný mini mixér na smoothie",
+  "group": "doma",
+  "price": 1390,
+  "tag": "Smoothie kdekoli",
+  "desc": "Malý přenosný elektrický mixér na ovoce a smoothie, který se vejde do kabelky nebo na pracovní stůl.",
+  "bullets": [
+   "Přenosný mini mixér na smoothie",
+   "Varianty: bordó a červená",
+   "Skladem v EU (Itálie), zatím jen malé množství kusů"
+  ],
+  "delivery": "4–7 dní",
+  "dnote": "Odesíláme z evropského skladu (Itálie). Dodavatel udává dodání 4–7 dní. Zásoba dodavatele je malá (desítky kusů).",
+  "age": "Čepele jsou ostré. Dbejte na návod k použití."
+ }
+]
