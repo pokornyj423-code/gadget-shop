@@ -68,7 +68,7 @@ h2{font-size:clamp(28px,5vw,40px);margin:0 0 22px}h3{font-size:20px;line-height:
 .media,.pstage{position:relative;aspect-ratio:1/1;display:grid;place-items:center;background:radial-gradient(closest-side at 50% 52%,hsl(var(--h) 85% 58% / .42),transparent 78%)}
 .media:after,.pstage:after{content:"";position:absolute;left:22%;right:22%;bottom:11%;height:7%;background:radial-gradient(closest-side,rgba(0,0,0,.6),transparent);border-radius:50%}
 .pimg{position:relative;z-index:1;width:82%;height:82%;object-fit:contain;filter:drop-shadow(0 18px 20px rgba(0,0,0,.5));transition:transform .5s cubic-bezier(.2,.8,.2,1)}
-.pimg.illu{width:80%;height:80%;object-fit:cover;filter:none;border-radius:var(--rm);box-shadow:0 18px 34px rgba(0,0,0,.5)}.pimg.illu+.badge{left:50%;transform:translateX(-50%);bottom:7%}
+.pimg.illu{width:80%;height:80%;object-fit:cover;filter:none;border-radius:var(--rm);box-shadow:0 18px 34px rgba(0,0,0,.5)}.pimg.illu+.badge{left:50%;transform:translateX(-50%);bottom:6%;white-space:nowrap;font-size:10.5px}
 .card:hover .pimg:not(.illu){transform:scale(1.06) translateY(-4px)}
 .badge{position:absolute;z-index:2;left:12px;bottom:12px;font-size:11px;background:rgba(0,0,0,.55);padding:2px 9px;border-radius:999px;color:#ddd}
 .b{padding:4px 16px 18px;transform:translateZ(24px)}.b h3{font-size:17px;margin:6px 0 4px}.b p{margin:0 0 10px;color:var(--muted);font-size:14px;line-height:1.4}
