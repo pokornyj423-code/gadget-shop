@@ -98,3 +98,19 @@ footer .cols{display:grid;gap:26px;grid-template-columns:1fr}footer b{display:bl
 @media(min-width:860px){:root{--pad:32px}.grid{grid-template-columns:repeat(3,1fr)}.sec{margin-top:96px}.hero{padding:40px 0 0}.hg{grid-template-columns:1.1fr .9fr;gap:20px}.hc{text-align:left;order:1}.scene{order:2;height:480px;--w:260px;--rad:270px}.floor{width:420px;margin-left:-210px;bottom:50px}.hero p{margin-left:0}.cta{justify-content:flex-start}.cta .btn{flex:0 0 auto;max-width:none;padding:15px 32px}.prod{grid-template-columns:1fr 1fr;gap:48px;align-items:start}.b{padding:6px 20px 22px}.b h3{font-size:19px}.cat{min-height:300px}.ct h3{font-size:32px}.ct{padding:30px}}
 @media(max-width:380px){.grid{gap:12px}.b{padding:2px 12px 14px}.price{font-size:18px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}.stage{transform:rotateX(-8deg) rotateY(-20deg)}}
+
+/* 3D */
+.v3d canvas{position:absolute;inset:0;width:100%!important;height:100%!important;display:block;opacity:0;transition:opacity .8s ease;z-index:3;cursor:grab}
+.v3d canvas:active{cursor:grabbing}
+.v3d.live canvas{opacity:1}
+.v3d.live>.stage,.v3d.live>.pimg,.v3d.live>.badge{visibility:hidden}
+.scene.v3d.live{perspective:none}
+.scene.v3d{height:340px}
+.cap3d{position:absolute;z-index:4;left:50%;transform:translateX(-50%);bottom:12px;font-size:11px;letter-spacing:.02em;color:#cfd3e6;background:rgba(10,13,28,.6);border:1px solid var(--line);padding:3px 10px;border-radius:999px;white-space:nowrap;pointer-events:none;display:none}
+.v3d.live .cap3d{display:block}
+.pcol{display:grid;gap:18px;align-content:start}
+.look h3{margin:0 0 10px;font-size:18px}
+.look .lk{position:relative;aspect-ratio:1/1;max-width:340px;border-radius:var(--rl);border:1px solid var(--line);background:radial-gradient(closest-side,hsl(var(--h) 85% 58% / .35),transparent 78%),var(--glass);display:grid;place-items:center}
+.look .lk img{width:82%;height:82%;object-fit:contain;filter:drop-shadow(0 14px 16px rgba(0,0,0,.5))}
+.look .pimg{max-width:340px;position:relative}
+@media(min-width:860px){.scene.v3d{height:520px}}

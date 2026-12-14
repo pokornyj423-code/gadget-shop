@@ -24,4 +24,10 @@
   }
   var sc=d.querySelector('.scene');
   if(sc&&!reduce){var t=false;window.addEventListener('scroll',function(){if(t)return;t=true;requestAnimationFrame(function(){t=false;var y=Math.min(window.scrollY,500);sc.style.transform='translateY('+(y*0.1).toFixed(1)+'px)';});},{passive:true});}
+var v3=d.querySelector('.v3d'), src3=(d.currentScript&&d.currentScript.src)||'';
+  function gl(){return !!window.WebGLRenderingContext;}
+  if(v3&&!reduce&&'IntersectionObserver' in window&&gl()){
+    var go=function(){import(new URL('three-app.js',src3||location.href).href).then(function(m){m.init(v3,{mode:v3.getAttribute('data-mode'),slugs:v3.getAttribute('data-slugs').split(',')});}).catch(function(){});};
+    var o3=new IntersectionObserver(function(es){if(es[0].isIntersecting){o3.disconnect();go();}},{rootMargin:'200px'});o3.observe(v3);
+  }
 })();
